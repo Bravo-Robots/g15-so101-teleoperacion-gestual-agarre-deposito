@@ -6,7 +6,7 @@
 | GitHub de David | Repositorio independiente `david2526IA/g15-so101-teleoperacion-gestual-agarre-deposito`. |
 | Hugging Face de Bravo Robots | Dataset `bravo-robots/g15-so101-evaluacion-agarre-deposito-r02`. La carpeta vecina `G15_R02_Hugging_Face` contiene la ficha, los CSV y los medios seleccionados. |
 
-Los dos repositorios de GitHub publican la misma revisión de código, diseño CAD, documentación y evidencias visuales. Los dos README y la ficha del dataset acreditan a David (`david2526IA`) y Bravo Robots como autores del G15 R02.
+Los dos repositorios de GitHub publican la misma revisión de código, diseño CAD, documentación y evidencias visuales. Los README de GitHub identifican como autor a David (`david2526IA`) en su cuenta y a Bravo Robots en la cuenta de la empresa. La ficha del dataset acredita a ambos.
 
 La publicación de los tres destinos es pública. La referencia SO-101 conserva sus términos y atribución. La licencia de los materiales propios queda a elección de sus titulares.
 

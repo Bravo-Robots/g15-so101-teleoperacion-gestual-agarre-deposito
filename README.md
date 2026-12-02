@@ -1,6 +1,6 @@
 # G15 R02 · SO-101 teleoperado por gestos para agarre y depósito
 
-**Autoría compartida** · [David (david2526IA)](https://github.com/david2526IA) y [Bravo Robots](https://github.com/Bravo-Robots).
+**Autor** · [Bravo Robots](https://github.com/Bravo-Robots)
 
 G15 integra una célula CAD, un SO-101 simulado en MuJoCo y un mando por gestos de la mano. La tarea de referencia consiste en recoger un cubo de 30 mm en A, transportarlo y dejarlo apoyado en el alojamiento R02 de 32 mm en B.
 
