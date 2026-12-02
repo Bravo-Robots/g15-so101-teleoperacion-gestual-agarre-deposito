@@ -1,0 +1,16 @@
+ensayo,dx_mm,dy_mm,giro_deg,acierto,error_B_mm,holgura_B_mm,criterios_incumplidos
+ensayo_01,0.0,0.0,-1.5,False,90.00093479331194,-89.94836104836445,"elevacion_50_mm, contacto_bilateral_durante_traslado, error_centro_menor_5_mm, apoyo_B_ultimo_segundo, cubo_dentro_del_alojamiento_R02, altura_de_asiento"
+ensayo_02,0.0,0.0,0.0,True,0.6450255235138362,0.3528666603647276,
+ensayo_03,0.0,0.0,1.5,False,90.9883743143214,-90.03264201503251,"elevacion_50_mm, contacto_bilateral_durante_traslado, error_centro_menor_5_mm, apoyo_B_ultimo_segundo, cubo_dentro_del_alojamiento_R02"
+ensayo_04,-0.45,-0.45,-1.5,False,90.79326680026466,-89.78046923271039,"elevacion_50_mm, contacto_bilateral_durante_traslado, error_centro_menor_5_mm, apoyo_B_ultimo_segundo, cubo_dentro_del_alojamiento_R02"
+ensayo_05,-0.45,-0.45,0.0,False,90.62769947735462,-89.66467120765235,"elevacion_50_mm, contacto_bilateral_durante_traslado, error_centro_menor_5_mm, apoyo_B_ultimo_segundo, cubo_dentro_del_alojamiento_R02"
+ensayo_06,-0.45,-0.45,1.5,False,90.76416105961322,-89.73918468537158,"elevacion_50_mm, contacto_bilateral_durante_traslado, error_centro_menor_5_mm, apoyo_B_ultimo_segundo, cubo_dentro_del_alojamiento_R02"
+ensayo_07,-0.45,0.45,-1.5,False,91.6507994289251,-90.68602923771068,"elevacion_50_mm, contacto_bilateral_durante_traslado, error_centro_menor_5_mm, apoyo_B_ultimo_segundo, cubo_dentro_del_alojamiento_R02"
+ensayo_08,-0.45,0.45,0.0,False,91.50739718973287,-90.51957126844468,"elevacion_50_mm, contacto_bilateral_durante_traslado, error_centro_menor_5_mm, apoyo_B_ultimo_segundo, cubo_dentro_del_alojamiento_R02"
+ensayo_09,-0.45,0.45,1.5,False,91.29400922551271,-90.29482845274075,"elevacion_50_mm, contacto_bilateral_durante_traslado, error_centro_menor_5_mm, apoyo_B_ultimo_segundo, cubo_dentro_del_alojamiento_R02"
+ensayo_10,0.45,-0.45,-1.5,True,0.5928823611617182,0.41675866643468007,
+ensayo_11,0.45,-0.45,0.0,True,0.8152243195172835,0.18101155337559666,
+ensayo_12,0.45,-0.45,1.5,True,0.8365807767828849,0.16052827914213352,
+ensayo_13,0.45,0.45,-1.5,True,0.9086199118976032,0.042125476385684,
+ensayo_14,0.45,0.45,0.0,True,0.8556291504630372,0.13075154813259263,
+ensayo_15,0.45,0.45,1.5,True,0.9002757103986533,0.03467521073531512,

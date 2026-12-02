@@ -1,0 +1,21 @@
+{
+  "duracion_s": 9.6,
+  "altura_ganada_mm": 76.01511287043428,
+  "error_centro_B_mm": 0.8944290348568043,
+  "deriva_final_mm": 9.833613675513683e-08,
+  "fraccion_contacto_bilateral_traslado": 1.0,
+  "centro_final_mm": [
+    121.10571441383192,
+    -65.01601838839852,
+    32.892244579783785
+  ],
+  "criterios": {
+    "inicio_en_A": true,
+    "elevacion_50_mm": true,
+    "contacto_bilateral_durante_traslado": true,
+    "error_centro_menor_5_mm": true,
+    "apoyo_B_ultimo_segundo": true,
+    "pinza_libre_ultimo_segundo": true,
+    "deriva_menor_1_mm": true
+  }
+}

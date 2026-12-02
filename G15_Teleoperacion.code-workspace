@@ -1,0 +1,14 @@
+{
+  "folders": [
+    {
+      "name": "G15 · Teleoperación y diseño",
+      "path": "."
+    }
+  ],
+  "settings": {
+    "files.exclude": {
+      "**/__pycache__": true,
+      "**/.pytest_cache": true
+    }
+  }
+}

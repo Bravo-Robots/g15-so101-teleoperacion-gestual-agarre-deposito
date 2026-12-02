@@ -1,0 +1,61 @@
+import FreeCAD as A, Part, os, math
+from FreeCAD import Vector as V
+from pathlib import Path
+out=Path(os.environ.get('G15_OUT', os.getcwd()))
+(out/'mallas').mkdir(exist_ok=True)
+doc=A.newDocument('G15')
+def add(name,shape):
+    obj=doc.addObject('Part::Feature',name)
+    obj.Shape=shape
+    assert shape.isValid() and shape.Volume>0, name
+    shape.exportStl(str(out/'mallas'/(name+'.stl')))
+    return obj
+def box(x,y,z,a,b,c): return Part.makeBox(a,b,c,V(x,y,z))
+def cyl(x,y,z,r,h): return Part.makeCylinder(r,h,V(x,y,z))
+plate=box(-240,-170,0,480,340,12)
+for x in range(-200,201,40):
+    for y in range(-120,121,40):
+        plate=plate.cut(cyl(x,y,-1,3.3,14))
+add('Placa_perforada',plate)
+for i,(x,y) in enumerate([(-210,-145),(210,-145),(-210,145),(210,145)]):
+    add('Pie_'+str(i),cyl(x,y,-18,14,18))
+add('Base_giratoria',cyl(-140,0,12,43,12).fuse(cyl(-140,0,24,30,48)))
+# Parallel side plates with circular bosses and transverse bores.
+joints=[(-140,78),(-85,211),(47,142)]
+def cross(x,y,z,r,h): return Part.makeCylinder(r,h,V(x,y,z),V(0,1,0))
+for i,((x,z),(u,w)) in enumerate(zip(joints,joints[1:])):
+    length=math.hypot(u-x,w-z)
+    for k,y in enumerate(((-20,12),(-11,3))[i]):
+        beam=box(0,y,-12,length,8,24)
+        beam.rotate(V(0,0,0),V(0,1,0),-math.degrees(math.atan2(w-z,u-x)))
+        beam.translate(V(x,0,z))
+        for a,b in [(x,z),(u,w)]:
+            beam=beam.fuse(cross(a,y,b,16,8)).cut(cross(a,y-1,b,6,10))
+        add(f'Biela_{i}_{k}',beam.removeSplitter())
+for i,(x,z) in enumerate(joints):
+    add('Eje_'+str(i),cross(x,-22,z,6,44))
+    add('Motor_'+str(i),cross(x,20,z,18,19))
+add('Muneca',box(33,-11,110,28,22,32))
+for i,y in enumerate([-24,18]):
+    add('Mordaza_'+str(i),box(39,y,79,16,6,38))
+for i,(x,y) in enumerate([(47,0),(90,-72)]):
+    add('Estacion_'+str(i),box(x-30,y-30,12,60,60,5).cut(box(x-17,y-17,15,34,34,4)))
+add('Pieza',box(32,-15,15,30,30,30))
+# Carro de cierre y soporte del hombro, con paso para el eje.
+add('Carro_pinza',box(34,-25,110,26,50,9))
+add('Soporte_hombro',box(-153,-10,62,26,20,30).cut(cross(-140,-11,78,6,22)))
+for i,(x,y) in enumerate([(-160,-20),(-120,-20),(-160,20),(-120,20)]):
+    head=cyl(x,y,24,4.5,3)
+    head=head.cut(box(x-2.8,y-.6,26,5.6,1.2,2))
+    add('Tornillo_'+str(i),head)
+add('Poste_camara',box(179,111,12,22,22,180))
+# Orientar el eje óptico desde la cámara al centro de la tarea.
+pivot=V(190,122,197)
+direction=V(65,-30,35)-pivot
+rotation=A.Rotation(V(0,-1,0),direction)
+for name,body in [('Camara',box(161,106,183,58,32,28)),('Optica',cross(190,95,197,10,12))]:
+    body.rotate(pivot,rotation.Axis,math.degrees(rotation.Angle))
+    add(name,body)
+doc.recompute()
+doc.saveAs(str(out/'Celula_G15.FCStd'))
+Part.export(doc.Objects,str(out/'Celula_G15.step'))

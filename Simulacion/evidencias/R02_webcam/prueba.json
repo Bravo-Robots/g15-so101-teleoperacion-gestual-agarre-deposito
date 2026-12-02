@@ -1,0 +1,11 @@
+{
+  "activaciones": 3,
+  "fotogramas": 51,
+  "detecciones": 24,
+  "fotogramas_dedos_extendidos": 12,
+  "inferencia_p50_ms": 9.956551,
+  "mando": true,
+  "retirada_por_silencio": true,
+  "rearme": true,
+  "consigna_congelada_sin_entrada_valida": true
+}

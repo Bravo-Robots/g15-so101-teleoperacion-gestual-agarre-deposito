@@ -1,0 +1,24 @@
+{
+  "duracion_s": 9.6,
+  "altura_ganada_mm": 1.4131634956118049,
+  "error_centro_B_mm": 91.6507994289251,
+  "deriva_final_mm": 0.0001820789749601466,
+  "fraccion_contacto_bilateral_traslado": 0.0,
+  "centro_final_mm": [
+    70.1611578278579,
+    10.581766837067242,
+    32.999559110406935
+  ],
+  "holgura_minima_final_mm": -90.68602923771068,
+  "criterios": {
+    "inicio_en_A": true,
+    "elevacion_50_mm": false,
+    "contacto_bilateral_durante_traslado": false,
+    "error_centro_menor_5_mm": false,
+    "apoyo_B_ultimo_segundo": false,
+    "pinza_libre_ultimo_segundo": true,
+    "deriva_menor_1_mm": true,
+    "cubo_dentro_del_alojamiento_R02": false,
+    "altura_de_asiento": true
+  }
+}
